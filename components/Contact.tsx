@@ -3,6 +3,7 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import LogoD from "./LogoD";
+import DevartLine from "./DevartLine";
 
 const IMG_BG =
   "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=2400&auto=format&fit=crop";
@@ -76,6 +77,7 @@ export default function Contact() {
             © 2026 Drin Sallova. All rights reserved.
           </p>
         </div>
+        <div className="mx-auto max-w-[1600px] px-5 pb-8 text-[13px] text-paper md:px-10"><DevartLine heart="#c9a35f" /></div>
       </footer>
     </section>
   );
